@@ -23,6 +23,21 @@ One skill:
 npx skills add dhiraj-verhelm/agent-skills --skill davinci-resolve-color-grading
 ```
 
+## Plugins
+
+Claude Code plugins live in `plugins/`, listed in `.claude-plugin/marketplace.json`.
+
+| Plugin | What it does |
+|---|---|
+| [context-bar](plugins/context-bar/README.md) | A stacked bar above the prompt showing how full the context window is, one colour per `/context` category. Toggle with `/context-bar`. |
+
+Install in Claude Code:
+
+```
+/plugin marketplace add dhiraj-verhelm/agent-skills
+/plugin install context-bar@agent-skills
+```
+
 ## Adding a skill
 
 1. Create a folder under `skills/` named after the skill, in kebab-case (for example `skills/my-new-skill/`).

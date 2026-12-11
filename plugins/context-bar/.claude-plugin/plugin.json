@@ -1,0 +1,11 @@
+{
+  "name": "context-bar",
+  "version": "0.1.0",
+  "description": "Stacked context-window bar above the prompt, one colour per /context category; toggle with /context-bar.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Dhiraj Khanna"
+  },
+  "homepage": "https://github.com/dhiraj-verhelm/agent-skills/tree/main/plugins/context-bar",
+  "license": "MIT"
+}

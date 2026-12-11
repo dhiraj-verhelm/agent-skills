@@ -1,0 +1,14 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "Dhiraj Khanna"
+  },
+  "description": "Claude Code plugins by Dhiraj Khanna, alongside the skills in this repository.",
+  "plugins": [
+    {
+      "name": "context-bar",
+      "source": "./plugins/context-bar",
+      "description": "Stacked context-window bar above the prompt, one colour per /context category; toggle with /context-bar."
+    }
+  ]
+}
